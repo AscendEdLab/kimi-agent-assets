@@ -1,0 +1,18 @@
+# Real credentials - never commit
+**/*.local.json
+**/.env
+**/secrets/
+
+# Runtime outputs
+**/output/
+**/logs/
+**/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

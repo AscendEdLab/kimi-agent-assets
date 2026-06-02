@@ -1,0 +1,17 @@
+{
+  "project": "[project-name]",
+  "google_drive": {
+    "service_account_file": "/mnt/agents/upload/secrets/gdrive-service-account.json",
+    "target_folder_id": "YOUR_FOLDER_ID_HERE",
+    "share_with": ["your-email@example.com"]
+  },
+  "notion": {
+    "integration_token": "secret_YOUR_NOTION_TOKEN_HERE",
+    "database_id": "YOUR_DATABASE_ID_HERE"
+  },
+  "scraping": {
+    "target_url": "https://example.com",
+    "delay_ms": 1000,
+    "max_retries": 2
+  }
+}

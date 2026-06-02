@@ -1,0 +1,7 @@
+{
+  "notion": {
+    "integration_token": "secret_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "default_database_id": "YOUR_DATABASE_ID_HERE",
+    "version": "2022-06-28"
+  }
+}

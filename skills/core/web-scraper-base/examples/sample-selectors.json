@@ -1,0 +1,15 @@
+{
+  "example_hospital_procedures": {
+    "url": "https://www.ha.org.hk/visitor/ha_visitor_index.asp?Content_ID=100148",
+    "selectors": {
+      "container": "table.procedure-table tr",
+      "fields": {
+        "procedure": "td:nth-child(1)",
+        "price_min": "td:nth-child(2)",
+        "price_max": "td:nth-child(3)"
+      }
+    },
+    "pagination": null,
+    "output_format": "csv"
+  }
+}

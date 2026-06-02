@@ -1,0 +1,7 @@
+{
+  "google_drive": {
+    "service_account_file": "/mnt/agents/upload/secrets/gdrive-service-account.json",
+    "default_folder_id": "YOUR_FOLDER_ID_HERE",
+    "default_share_with": ["your-email@example.com"]
+  }
+}

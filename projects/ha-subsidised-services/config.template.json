@@ -1,0 +1,22 @@
+{
+  "project": "ha-subsidised-services",
+  "google_drive": {
+    "service_account_file": "/mnt/agents/upload/secrets/gdrive-service-account.json",
+    "target_folder_id": "YOUR_HA_FOLDER_ID_HERE",
+    "share_with": ["admin@ascendedlab.com"]
+  },
+  "notion": {
+    "integration_token": "secret_YOUR_NOTION_TOKEN_HERE",
+    "project_log_database_id": "YOUR_DATABASE_ID_HERE"
+  },
+  "scraping": {
+    "target_url": "https://www.ha.org.hk/visitor/ha_visitor_index.asp?Content_ID=100148",
+    "delay_ms": 1500,
+    "max_retries": 2,
+    "output_format": "csv"
+  },
+  "validation": {
+    "reference_file": "/mnt/agents/upload/ha_reference_2025.csv",
+    "price_change_threshold": 0.20
+  }
+}
